@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1618">
+  <meta name="description" content="Review an opponent’s early objectives, inspect the evidence from each match and prepare a scouting brief.">
+  <title>Macro Receipt · League of Legends scouting</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to scouting desk</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i></span><span>Macro Receipt</span></div>
+      <span class="game-label">League of Legends</span>
+      <label class="import-button" for="import"><span aria-hidden="true" class="import-icon">↑</span>Import JSON<input id="import" type="file" accept=".json,application/json"></label>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    <section class="hero" aria-labelledby="desk-title">
+      <div class="hero-copy">
+        <p class="overline accent"><span class="signal" aria-hidden="true"></span>Opponent scouting desk</p>
+        <h1 id="desk-title">Scout the opening<span>.</span></h1>
+        <p class="lede">Find early objective patterns, check the match evidence and bring a focused brief into game prep.</p>
+      </div>
+      <div class="field-art" aria-hidden="true">
+        <div class="field-map">
+          <i class="map-lane lane-outer"></i><i class="map-lane lane-inner"></i>
+          <i class="map-mid"></i><i class="map-river"></i>
+          <i class="map-base base-blue"></i><i class="map-base base-red"></i>
+          <i class="pit pit-upper"></i><i class="pit pit-lower"></i>
+        </div>
+        <span class="map-label map-upper">Upper river</span><span class="map-label map-lower">Lower river</span>
+      </div>
+    </section>
+
+    <section class="filters" aria-label="Scouting filters">
+      <div class="filter-field"><label for="team">Opponent</label><div class="select-wrap"><select id="team"></select></div></div>
+      <div class="filter-field"><label for="side">Opponent side</label><div class="select-wrap"><select id="side"><option value="all">Both sides</option><option value="blue">Blue side</option><option value="red">Red side</option></select></div></div>
+      <div class="filter-field"><label for="jungle">Opponent jungle pick</label><div class="select-wrap"><select id="jungle"><option value="all">All jungle picks</option></select></div></div>
+      <p id="context" class="context" aria-live="polite"></p>
+    </section>
+    <p id="status" class="status" role="status"></p>
+    <noscript><p class="status">Enable JavaScript to explore the scouting data.</p></noscript>
+
+    <div class="desk-grid">
+      <section class="patterns" aria-labelledby="patterns-title">
+        <div class="section-head"><span aria-hidden="true" class="section-rule"></span><h2 id="patterns-title">Objective patterns</h2></div>
+        <p class="section-help">Select a pattern to inspect its receipts.</p>
+        <div id="insights" class="insights" role="group" aria-label="Objective patterns"></div>
+      </section>
+
+      <section class="brief-sheet" aria-labelledby="brief-title">
+        <div class="brief-top"><span class="paper-mark" aria-hidden="true">≡</span><h2 id="brief-title">Prep brief</h2></div>
+        <div id="brief" class="brief-content" aria-live="polite"></div>
+        <div class="brief-actions"><button id="copy" type="button">Copy brief</button></div>
+      </section>
+    </div>
+
+    <section class="evidence" aria-labelledby="evidence-title">
+      <div class="section-head"><span aria-hidden="true" class="section-rule"></span><h2 id="evidence-title">Match receipts</h2></div>
+      <div id="receipts" class="receipts" aria-live="polite"></div>
+    </section>
+    <footer class="source-foot"><span class="source-label">Data source</span><div id="source"></div></footer>
+  </main>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

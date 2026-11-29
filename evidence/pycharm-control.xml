@@ -1,0 +1,25 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/check_pipeline_control.py</file>
+  <line>2</line>
+  <module>macro-receipt</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/check_pipeline_control.py" />
+  <problem_class id="PyDictDuplicateKeysInspection" severity="ERROR" attribute_key="ERRORS_ATTRIBUTES">Dictionary contains duplicate keys</problem_class>
+  <description>Dictionary contains duplicate keys 'first_dragon'</description>
+  <highlighted_element>&quot;first_dragon&quot;</highlighted_element>
+  <language>Python</language>
+  <offset>12</offset>
+  <length>14</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/check_pipeline_control.py</file>
+  <line>2</line>
+  <module>macro-receipt</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/check_pipeline_control.py" />
+  <problem_class id="PyDictDuplicateKeysInspection" severity="ERROR" attribute_key="ERRORS_ATTRIBUTES">Dictionary contains duplicate keys</problem_class>
+  <description>Dictionary contains duplicate keys 'first_dragon'</description>
+  <highlighted_element>&quot;first_dragon&quot;</highlighted_element>
+  <language>Python</language>
+  <offset>36</offset>
+  <length>14</length>
+</problem>
+</problems>

@@ -1,0 +1,21 @@
+Starting up PyCharm 2026.3 (build PC-263.7307.206)…done.
+Opening project…
+done.
+Initializing project…Loaded the 'Macro Receipt' profile from the file '$PROJECT_DIR$/.idea/inspectionProfiles/Macro_Receipt.xml'
+done.
+Inspecting with the 'Macro Receipt' profile
+
+Scanning scope…
+Analyzing code in …/data.js
+Analyzing code in …/styles.css
+Analyzing code in …/tests/scouting.test.cjs
+Analyzing code in …/app.js
+Analyzing code in …/tests/test_importers.py
+Analyzing code in …/tools/import_archive.py
+Analyzing code in …/tools/import_grid.py
+Analyzing code in …/index.html
+
+Done.
+
+Ran 2 tests in 0.002s
+OK
